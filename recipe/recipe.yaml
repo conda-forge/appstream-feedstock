@@ -14,7 +14,7 @@ source:
   sha256: 2c47e781e9c51962bb4b37e5f016aa975f39be016d880878c5778215a737e551
 
 build:
-  number: 0
+  number: 1
   skip:
     - win
   script: |
@@ -40,7 +40,7 @@ requirements:
     - ${{ stdlib('c') }}
     - meson >=0.62.0
     - ninja
-    - pkg-config
+    - pkgconf
     - gobject-introspection
     - glib
     - gperf
